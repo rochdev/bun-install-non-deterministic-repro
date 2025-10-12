@@ -1,0 +1,30 @@
+name: Test
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref || github.run_id }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        test: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64]
+    runs-on: ubuntu-latest
+    steps:
+      - run: u
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.2.23
+      - run: uname -mprs
+      - run: bun --revision
+      - run: bun install --linker=isolated --omit=peer --ignore-engines
+      - run: cat node_modules/.bun/node_modules/collections/package.json
+      - run: node node_modules/.bun/q@2.0.0/node_modules/q

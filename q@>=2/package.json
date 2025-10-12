@@ -1,0 +1,13 @@
+{
+  "name": "q-22ea1c64-dcbbaca194e5c3b95218d861424a03eced72e642",
+  "version": "1.0.0",
+  "license": "BSD-3-Clause",
+  "private": true,
+  "dependencies": {
+    "q": ">=2 <=2.0.3"
+  },
+  "trustedDependencies": [
+    "q",
+    "libpq"
+  ]
+}

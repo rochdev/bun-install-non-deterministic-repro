@@ -1,0 +1,13 @@
+{
+  "name": "collections-fa4b9d69",
+  "version": "1.0.0",
+  "license": "BSD-3-Clause",
+  "private": true,
+  "dependencies": {
+    "collections": "5 <=5.1.13"
+  },
+  "trustedDependencies": [
+    "collections",
+    "libpq"
+  ]
+}
